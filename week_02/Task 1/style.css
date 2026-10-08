@@ -1,0 +1,19 @@
+body {
+    background-color: #f4fdff;
+    color: #03285C;
+    font: 16px/1.5 "Geneva", Verdana, sans-serif;
+    text-align: center;
+}
+
+.headerDiv {
+    padding: 20px;
+    font: 19px/1 bold "Geneva", Verdana, sans-serif;
+}
+
+.contentDiv {
+    background-color: #eef3fc;
+    border: thin solid #4068A1;
+    width: 500px;
+    margin: auto;
+    padding: 10px;
+}
