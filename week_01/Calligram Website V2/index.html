@@ -7,22 +7,20 @@
         <style>
             body {
                 background-color: #ffe6ce;
-                color: #1a1a1a;
+                color: #242424;
             }
 
-            .headerDiv{
+            #header {
                 text-align: center;
                 letter-spacing: -1px;
-                font: bold larger/1 "Century Gothic", Arial, sans-serif;
+                font: bold 19px/1 "Century Gothic", Arial, sans-serif;
             }
 
-            .moonDiv {
+            #paragraph {
                 font: 16px/1.5 "Century Gothic", Arial, sans-serif;
                 border-style: double;
                 border-width: thick;
-                margin: auto;
-                width: 500px;
-                line-height: 1.5;
+                padding: 20px;
                 text-align: center;
             }
 
@@ -35,7 +33,7 @@
 
     <body>
 
-        <div class="headerDiv">
+        <div id="header">
 
             <h1>
                 Tomcat Disposables Calligram
@@ -47,30 +45,69 @@
 
         </div>
 
-        <div class="moonDiv">
+        <div style="display: grid; grid-template-columns: 50% 50%;">
 
-            <p>
-                Is &nbsp there &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp cheese &nbsp in <br>
-                the &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp g r e a t &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp beyond? <br>
-                What's &nbsp &nbsp the &nbsp &nbsp moon &nbsp &nbsp made &nbsp &nbsp of? <br>
-                Meet me there after I'm gone. <br>
-                Life gets shorter, teeth grow long. <br>
-                Mind me not and I'll mind my own. <br>
-                And my mind held the &nbsp same light as <br>
-                the &nbsp &nbsp . &nbsp &nbsp &nbsp o n e &nbsp i n &nbsp y o u r &nbsp &nbsp &nbsp . &nbsp &nbsp eyes. <br>
+            <div id="paragraph">
+                <p>
+                    Is &nbsp there &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp cheese &nbsp in <br>
+                    &nbsp &nbsp the &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp g r e a t &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp beyond? <br>
+                    What's &nbsp &nbsp the &nbsp &nbsp moon &nbsp &nbsp made &nbsp &nbsp of? <br>
+                    Meet me there after I'm gone. <br>
+                    Life gets shorter, teeth grow long. <br>
+                    Mind me not and I'll mind my own. <br>
+                    And my mind held the &nbsp same light as <br>
+                    the &nbsp &nbsp ◉ &nbsp &nbsp &nbsp one &nbsp in &nbsp your &nbsp &nbsp &nbsp ◉ &nbsp &nbsp eyes. <br>
 
-                Do I belong &nbsp &nbsp in right &nbsp &nbsp and wrong? <br>
-                One dies alone? And why? Don't know. <br>
-                Goodbye, &nbsp &nbsp so &nbsp &nbsp &nbsp l o n g. <br>
-                To &nbsp mice &nbsp in &nbsp homes. <br>
-                Nature, &nbsp &nbsp I &nbsp &nbsp guess. <br>
-                Nature, &nbsp &nbsp I guess. <br>
-                Nature, &nbsp I guess. <br>
- 
-            </p>
+                    Do &nbsp I &nbsp belong &nbsp in &nbsp right &nbsp and &nbsp wrong? <br>
+                    One dies alone? And why? Don't know. <br>
+                    Goodbye, &nbsp &nbsp so &nbsp &nbsp l o n g. <br>
+                    To &nbsp mice &nbsp in &nbsp homes. <br>
+                    Nature, &nbsp &nbsp I &nbsp &nbsp guess. <br>
+                    Nature, &nbsp I &nbsp guess. <br>
+                    Nature, I guess. <br>
+        
+                </p>
+            </div>
 
+            <div id="paragraph">
+
+                <h3 id="header", style="text-align:left">
+                    Original Text:
+                </h3>
+
+                <p style="text-align:left">
+                    Is there cheese in <br>
+                    the great beyond? <br>
+                    What's the moon made  of? <br>
+                    Meet me there after I'm gone. <br>
+                    Life gets shorter, teeth grow long. <br>
+                    Mind me not and I'll mind my own. <br>
+                    And my mind held the same light as <br>
+                    the one in your eyes. <br>
+
+                    Do I belong in right and wrong? <br>
+                    One dies alone? And why? Don't know. <br>
+                    Goodbye, so long. <br>
+                    To mice in  homes. <br>
+                    Nature, I guess. <br>
+                    Nature, I guess. <br>
+                    Nature, I guess. <br>
+                </p>
+            </div>
+    
         </div>
     
+        <br>
+
+        <div id="header">
+            <h3>
+                Album Cover:
+            </h3>
+
+            <a href="https://en.wikipedia.org/wiki/%22In_case_I_make_it,%22">
+                <img src="album_cover.jpg" alt="The album cover for in case i make it, by Will Wood. A drawing of an orange moon on a black background, surrounded by stars, with one section of the moon replaced by a slice of cheese.">
+            </a>
+        </div>
     </body>
 
 </html>
