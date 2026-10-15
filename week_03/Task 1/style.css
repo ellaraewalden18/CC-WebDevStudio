@@ -1,0 +1,22 @@
+body {
+    background-color: #FAF6E6;
+    color: #253827;
+}
+
+h1 {
+    letter-spacing: -1px;
+    font: bold 19px/1 "Tahoma", Arial, sans-serif;
+}
+
+h2 {
+    letter-spacing: -1px;
+    font: 16px/1 "Tahoma", Arial, sans-serif;
+}
+
+.images {
+    display: inline-block;
+}
+
+.block {
+    display: block;
+}
