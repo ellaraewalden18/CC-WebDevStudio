@@ -13,10 +13,6 @@ h2 {
     font: 16px/1 "Tahoma", Arial, sans-serif;
 }
 
-.images {
+.description {
     display: inline-block;
-}
-
-.block {
-    display: block;
 }
