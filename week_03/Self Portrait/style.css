@@ -1,16 +1,81 @@
 body {
-    background-color: white;
-    color: black;
+    background-color: #F4F0FF;
+    color: #251D42;
+}
+
+h1 {
+  font: bold 32px/1 "Century Gothic", Arial, sans-serif;
+  letter-spacing: -1px;
+}
+
+h3 {
+  font: bold 19px/1.5 "Century Gothic", Arial, sans-serif;
+  letter-spacing: -1px;
+  margin: auto;
+}
+
+p {
+  font: 16px/1.5 "Century Gothic", Arial, sans-serif;
+  display: inline-block;
+  margin: auto;
 }
 
 .dot {
-  height: 25px;
-  width: 25px;
-  background-color: #bbb;
-  border-radius: 50%;
+  height: 20px;
+  width: 20px;
+  background-color: #FFF1E1;
+  border-radius: 30%;
   display: inline-block;
 }
 
+.a {
+  background-color: #231E3E;
+}
+
+.b {
+  background-color: #241E45;
+}
+
+.c {
+  background-color: #2A1B55;
+}
+
+.d {
+  background-color: #623F87;
+}
+
+.e {
+  background-color: #8C6399;
+}
+
+.f {
+  background-color: #C391B0;
+}
+
+.g {
+  background-color: #F6C7C5;
+}
+
+.h {
+  background-color: #FAD6C6;
+}
+
 span:hover {
-  background-color: #333;
+  /* background-color: #333; */
+  border-radius: 50%;
+
+}
+
+.portrait {
+  width: 476px;
+  height: 476px;
+  margin: auto;
+  display: inline-block;
+  border: solid 5px black;
+  border-radius: 10px;
+  background-color: #000;
+}
+
+.sizes {
+  margin: auto;
 }
