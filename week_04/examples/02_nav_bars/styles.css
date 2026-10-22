@@ -1,0 +1,51 @@
+body {
+    font-family: Verdana;
+    margin: 50px; /* https://www.w3schools.com/Css/css_margin.asp */
+    font-size: 1.2em; /* https://www.geeksforgeeks.org/css/difference-between-em-and-rem-units-in-css/ */
+}
+
+h1 {
+    margin-block: 3rem;
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+/* in grid layout, each row has the same column layout */
+/* it's good if we want to force a designed size / width onto elements */
+.grid-nav {
+    display: grid;
+    /*grid-auto-flow: row;  !* default value *!*/
+    /*grid-auto-flow: column;  !* what happens? *!*/
+    /*grid-template-columns: 1fr 1fr 1fr 1fr; !* 4 equal width cols *!*/
+    /*grid-template-columns: repeat(4, 1fr);*/
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    list-style-type: none;
+}
+
+/* flex: every direct child element is a column*/
+/* note: sometimes it forces horizontal scrolling */
+/* in flexbox, each row has an independent column layout */
+/* it's good for keeping container sizes 'natural' / 'intrinsic' - just as big as the elements are */
+.flex-nav {
+    display: flex;
+    /*flex-direction: row;  !* default value *!*/
+    /*flex-direction: column;  !* what happens? *!*/
+    /*flex-wrap: wrap; !* prevent overflow *!*/
+    list-style-type: none;
+}
+
+/* "> *" selects all direct children */
+.flexbox-container > * {
+    /*flex-grow: 1;*/
+    /*flex-basis: 33%;*/
+}
+
+/* display div edges for clearer view */
+.grid-item, .flexbox-item {
+    outline: 2px solid black;
+    padding: 2rem;
+}
+

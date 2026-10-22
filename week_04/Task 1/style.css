@@ -1,0 +1,101 @@
+.zodiac-container {
+    display: flex;
+    justify-content: space-around;
+    /* flex-flow: column wrap; */
+
+}
+
+.aries { /* Red*/
+    width: 200px;
+    background-color: #FFB5B5;
+    border: 2px solid #960606;
+    color: #960606;
+}
+
+.taurus { /* Green*/
+    width: 200px;
+    background-color: #BFFFB5;
+    border: 2px solid #074F09;
+    color: #074F09;
+    
+}
+
+.gemini { /* Yellow*/
+    width: 200px;
+    background-color: #FFF1B3;
+    border: 2px solid #7A5720;
+    color: #7A5720;
+    
+}
+
+.cancer { /* Deep blue*/
+    width: 200px;
+    background-color: #B3CAFF;
+    border: 2px solid #0B2257;
+    color: #0B2257;
+    
+}
+
+.leo { /* Orange*/
+    width: 200px;
+    background-color: #FFC891;
+    border: 2px solid #542C03;
+    color: #542C03;
+    
+}
+
+.virgo { /* Brown*/
+    width: 200px;
+    background-color: #C7A08D;
+    border: 2px solid #1F1009;
+    color: #1F1009;
+    
+}
+
+.libra { /* Pink*/
+    width: 200px;
+    background-color: #FFD3F0;
+    border: 2px solid #8A005B;
+    color: #8A005B;
+    
+}
+
+.scorpio { /* Black*/
+    width: 200px;
+    background-color: #aaaaaa;
+    border: 2px solid #101010;
+    color: #101010;
+    
+}
+
+.sagittarius { /* Purple*/
+    width: 200px;
+    background-color: #E4D3FF;
+    border: 2px solid #290A5C;
+    color: #290A5C;
+    
+}
+
+.capricorn { /* Silver*/
+    width: 200px;
+    background-color: #DBDBDB;
+    border: 2px solid #4D4D4D;
+    color: #4D4D4D;
+    
+}
+
+.aquarius { /* Light blue*/
+    width: 200px;
+    background-color: #BFE6FF;
+    border: 2px solid #13669C;
+    color: #13669C;
+    
+}
+
+.pisces { /* Turquoise*/
+    width: 200px;
+    background-color: #CCFFF3;
+    border: 2px solid #005754;
+    color: #005754;
+    
+}
