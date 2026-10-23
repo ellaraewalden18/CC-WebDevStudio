@@ -1,100 +1,100 @@
-.zodiac-container {
+.zodiac-grid {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
+    flex-flow: row wrap;
+    align-items: center;
     /* flex-flow: column wrap; */
 
 }
 
-.aries { /* Red*/
+.zodiac-container {
     width: 200px;
-    background-color: #FFB5B5;
+    margin: 15px;
+    padding: 15px;
+    line-height: 0px;
+}
+
+
+
+.aries { /* Red */
+    background-color: #ffeded;
     border: 2px solid #960606;
     color: #960606;
 }
 
-.taurus { /* Green*/
-    width: 200px;
-    background-color: #BFFFB5;
+
+.taurus { /* Green */
+    background-color: #e4fce0;
     border: 2px solid #074F09;
     color: #074F09;
     
 }
 
-.gemini { /* Yellow*/
-    width: 200px;
-    background-color: #FFF1B3;
+.gemini { /* Yellow */
+    background-color: #f9f3dc;
     border: 2px solid #7A5720;
     color: #7A5720;
     
 }
 
-.cancer { /* Deep blue*/
-    width: 200px;
-    background-color: #B3CAFF;
+.cancer { /* Deep blue */
+    background-color: #e0e8f8;
     border: 2px solid #0B2257;
     color: #0B2257;
     
 }
 
-.leo { /* Orange*/
-    width: 200px;
-    background-color: #FFC891;
+.leo { /* Orange */
+    background-color: #f8ecde;
     border: 2px solid #542C03;
     color: #542C03;
     
 }
 
-.virgo { /* Brown*/
-    width: 200px;
-    background-color: #C7A08D;
+.virgo { /* Brown */
+    background-color: #f6e5db;
     border: 2px solid #1F1009;
     color: #1F1009;
     
 }
 
-.libra { /* Pink*/
-    width: 200px;
-    background-color: #FFD3F0;
+.libra { /* Pink */
+    background-color: #fae8f4;
     border: 2px solid #8A005B;
     color: #8A005B;
     
 }
 
-.scorpio { /* Black*/
-    width: 200px;
-    background-color: #aaaaaa;
+.scorpio { /* Black */
+    background-color: #c2c0c0;
     border: 2px solid #101010;
     color: #101010;
     
 }
 
-.sagittarius { /* Purple*/
-    width: 200px;
-    background-color: #E4D3FF;
+.sagittarius { /* Purple */
+    background-color: #eee7f9;
     border: 2px solid #290A5C;
     color: #290A5C;
     
 }
 
-.capricorn { /* Silver*/
-    width: 200px;
-    background-color: #DBDBDB;
+.capricorn { /* Silver */
+    background-color: #eeeded;
     border: 2px solid #4D4D4D;
     color: #4D4D4D;
     
 }
 
-.aquarius { /* Light blue*/
-    width: 200px;
-    background-color: #BFE6FF;
+.aquarius { /* Light blue */
+    background-color: #e9f6ff;
     border: 2px solid #13669C;
     color: #13669C;
     
 }
 
-.pisces { /* Turquoise*/
-    width: 200px;
-    background-color: #CCFFF3;
+.pisces { /* Turquoise */
+    background-color: #e9fef9;
     border: 2px solid #005754;
     color: #005754;
     
