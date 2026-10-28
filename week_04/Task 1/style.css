@@ -1,3 +1,14 @@
+body {
+    background-color: #f6fcff;
+    color: #101010;
+}
+
+h1 {
+    font: bolder 22px/1 "Trebuchet MS", Arial, sans-serif;
+    text-align: center;
+}
+
+
 .zodiac-grid {
     display: flex;
     justify-content: space-evenly;
@@ -8,94 +19,100 @@
 }
 
 .zodiac-container {
-    width: 200px;
+    width: 350px;
     margin: 15px;
     padding: 15px;
-    line-height: 0px;
+    border-radius: 25px;
 }
 
-
+.zodiac-header {
+    width: 100%;
+    border-radius: 50px;
+    font: bold 19px/0.2 "Verdana", Arial, sans-serif;
+}
 
 .aries { /* Red */
     background-color: #ffeded;
     border: 2px solid #960606;
     color: #960606;
+    font-family: Arial;
+    letter-spacing: 1px;
 }
 
-
-.taurus { /* Green */
+.taurus { /* Green HELVETICA*/
     background-color: #e4fce0;
     border: 2px solid #074F09;
     color: #074F09;
-    
+    font-family: Helvetica, sans-serif;
 }
 
 .gemini { /* Yellow */
     background-color: #f9f3dc;
     border: 2px solid #7A5720;
     color: #7A5720;
-    
+    font-family: "Verdana", Arial, sans-serif;
 }
 
 .cancer { /* Deep blue */
     background-color: #e0e8f8;
     border: 2px solid #0B2257;
     color: #0B2257;
-    
+    font-family: 'Monaco', monospace;
 }
 
-.leo { /* Orange */
+.leo { /* Orange COMIC SANS*/
     background-color: #f8ecde;
     border: 2px solid #542C03;
     color: #542C03;
-    
+    font-family: "Comic Sans MS", Arial, sans-serif;
 }
 
-.virgo { /* Brown */
+.virgo { /* Brown GARAMOND */
     background-color: #f6e5db;
     border: 2px solid #1F1009;
     color: #1F1009;
-    
+    font-family: Garamond, serif;
 }
 
-.libra { /* Pink */
+.libra { /* Pink COURIER */
     background-color: #fae8f4;
     border: 2px solid #8A005B;
     color: #8A005B;
-    
+    font-family: 'Courier New', monospace;
 }
 
 .scorpio { /* Black */
-    background-color: #c2c0c0;
+    background-color: #dedede;
     border: 2px solid #101010;
     color: #101010;
-    
+    font-family: 'Times New Roman', serif;
 }
 
 .sagittarius { /* Purple */
     background-color: #eee7f9;
     border: 2px solid #290A5C;
-    color: #290A5C;
-    
+    color: #290A5C; 
+    font-family: Cambria, Georgia, serif;
 }
 
-.capricorn { /* Silver */
+.capricorn { /* Silver GEORGIA*/
     background-color: #eeeded;
     border: 2px solid #4D4D4D;
     color: #4D4D4D;
+    font-family: Georgia, serif;
     
 }
 
-.aquarius { /* Light blue */
+.aquarius { /* Light blue VERDANA*/
     background-color: #e9f6ff;
     border: 2px solid #13669C;
     color: #13669C;
-    
+    font-family: Verdana, Arial, sans-serif;
 }
 
 .pisces { /* Turquoise */
     background-color: #e9fef9;
     border: 2px solid #005754;
     color: #005754;
-    
+    font-family: "Lucida Handwriting", 'Brush Script MT', cursive;
 }
