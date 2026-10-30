@@ -5,14 +5,46 @@ body {
 
 h1 {
     letter-spacing: -1px;
-    font: bold 19px/1 "Tahoma", Arial, sans-serif;
+    font: bold 25px/1 "Tahoma", Arial, sans-serif;
 }
 
 h2 {
     letter-spacing: -1px;
-    font: 16px/1 "Tahoma", Arial, sans-serif;
+    font: bold 22px/1 "Tahoma", Arial, sans-serif;
 }
 
-.description {
+h3 {
+    letter-spacing: -1px;
+    font: 19px/1.5 "Tahoma", Arial, sans-serif;
+}
+
+p {
+    font: 16px/1.5 "Tahoma", Arial, sans-serif;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+    background-color: #FAF6E6;
+}
+
+.beetle-butterfly {
+    display: block;
+    border: 5px double teal;
+}
+
+.catpill-geese {
+    display: inline;
+    margin: 25px;
+    border: 15px outset rgb(129, 149, 147);
+    position: relative;
+    left: 25%;
+    right: 25%;
+}
+
+.mantis-pigeon {
     display: inline-block;
+    margin: 5% 10%;
+    border: 2px dashed darkslategray;
+    border-radius: 25%;
 }
