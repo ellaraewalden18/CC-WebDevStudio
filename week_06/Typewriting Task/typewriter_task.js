@@ -42,26 +42,22 @@ function displayPara() { //Displaying the paragraph text one character at a time
     }
 }
 
-
-if (titleCheck) {
-    titleInter = setInterval(displayTitle, 100); //Updating text every 100 milliseconds
-} else {
-    clearInterval(titleInter);
+function textCheck() { //Checks what section of text has/needs to be displayed
+    if (titleCheck) {
+        displayTitle();
+    } else if (descriptCheck) {
+        displayDescript();
+    } else if (paraCheck) {
+        displayPara();
+    } else {
+        complete = true;
+    }
 }
 
-if (descriptCheck) {
-    descriptInter = setInterval(displayDescript, 100); //Updating text every 100 milliseconds
+complete = false;
+
+if (!complete) {
+    interval = setInterval(textCheck, 50); //Updating text every 100 milliseconds
 } else {
-    clearInterval(descriptInter);
+    clearInterval(interval);
 }
-
-if (paraCheck) {
-    paraInter = setInterval(displayPara, 100); //Updating text every 100 milliseconds
-} else {
-    clearInterval(paraInter);
-}
-
-
-// setInterval(displayDescript, 100); //Updating text every 1/2second
-
-// setInterval(displayPara, 100); //Updating text every 1/2second
