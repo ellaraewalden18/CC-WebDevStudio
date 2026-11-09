@@ -1,0 +1,33 @@
+body {
+    background-color: #8dc2ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.building-container {
+    position: relative;
+    border: 1px solid #2200ff;
+}
+
+.building {
+    position: absolute;
+    left: 0%;
+    top: 0%;
+    width: 100%;
+    z-index: -1;
+}
+
+.window-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 15%;
+    border: 1px solid #00ff11;
+
+}
+
+.window-container img {
+    width: 30%;
+    margin: 5%;
+}
