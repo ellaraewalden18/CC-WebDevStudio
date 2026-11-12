@@ -1,0 +1,34 @@
+.body-style {
+    background-color: #f1ebff;
+    color: #260351;
+    font: 16px 'Arial', sans-serif;
+
+}
+
+.body-style div {
+    border-bottom: 2px solid #c0b0d7;
+    padding: 20px;
+}
+
+.body-style h1 {
+    text-align: center;
+    font: bold 24px 'Arial', sans-serif;
+}
+
+.body-style h2 {
+    font: bold 19px 'Arial', sans-serif;
+}
+
+.body-style button {
+    background-color: #d9c9ff;
+    border: 2px solid #260351;
+    color: #260351;
+    padding: 15px;
+    margin: auto;
+    font: 16px 'Arial', sans-serif;
+}
+
+.body-style img {
+    width: 200px;
+    height: 200px;
+}
