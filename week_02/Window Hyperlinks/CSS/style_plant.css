@@ -1,6 +1,13 @@
 body {
     background-color: #fcffef;
     color: #444D27;
+    font: 16px/1.5 "Geneva", Verdana, sans-serif;
+}
+
+h1 {
+    padding: 20px;
+    font: bold 22px/1 "Geneva", Verdana, sans-serif;
+    text-align: center;
 }
 
 .plant-container {
@@ -8,7 +15,7 @@ body {
     grid-template-columns: repeat(3,auto);
     place-content: center;
     gap: 15px;
-    margin: auto;
+    margin: 5% 20%;
 }
 
 .plant-container img {
