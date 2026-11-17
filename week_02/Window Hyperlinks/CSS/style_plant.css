@@ -8,9 +8,20 @@ body {
     grid-template-columns: repeat(3,auto);
     place-content: center;
     gap: 15px;
+    margin: auto;
 }
 
 .plant-container img {
     border: 5px double #444D27;
     position: relative;
+    width: 100%;
+    height: auto;
+}
+
+#endImg {
+    transform: translate(0, 50%);
+}
+
+#centerImg {
+    transform: translate(102%);
 }
