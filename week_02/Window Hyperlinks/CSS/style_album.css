@@ -1,34 +1,36 @@
 body {
     background-color: #EFF5FF;
-    color: #27384D;
-    font: 16px/1.5 "Trebuchet MS", Helvetica, sans-serif;
+    color: #1b3657;
+    font: 19px/1.5 Helvetica, sans-serif;
 }
 
 h1 {
     padding: 20px;
     font: bold 22px/1 "Trebuchet MS", Helvetica, sans-serif;
+    color: #030d1a;
     text-align: center;
 }
 
 .album-container {
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: 50% 50%;
     place-content: center;
     gap: 30px;
     margin: 10% 20%;
 }
 
 .album {
-    border: 5px solid rgb(255, 0, 0);
+    border: 5px solid #030d1a;
+    width: 100%;
 }
 
 .album img {
-    border: 5px solid black;
     width: 100%;
     height: auto;
+    border-bottom: 5px solid #030d1a;
 }
 
 .album p {
-    border: 2px solid black;
     text-align: center;
+    padding: 0% 5%;
 }
