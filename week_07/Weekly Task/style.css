@@ -1,0 +1,64 @@
+body {
+    background-color: #ebebeb;
+    color: #1a1a1a;
+    font: 16px 'Trebuchet MS', sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+#content-container {
+    background-color: #f0f0f0;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    width: 560px;
+}
+
+#pet-container {
+    background-color: #f0f0f0;
+    margin: auto;
+    width: 500px;
+    height: 130px;
+    padding: 25px;
+    border: 5px double black;  
+}
+
+#pet {
+    margin: auto;
+    width: 225px;
+}
+
+#pet p {
+    margin: auto;
+    font-size: xx-large;
+}
+
+#pet-info {
+    width: 300px;
+    padding: 25px;
+    border: 5px double black;
+}
+
+#pet-info span {
+    font-weight: bold;
+}
+
+#settings {
+    width: 300px;
+    padding: 25px;
+    border: 5px double black;
+}
+
+#settings input {
+    display: block;
+    margin-bottom: 20px;
+    width: 200px;
+}
+
+.backwards {
+    direction: rtl;
+    unicode-bidi: bidi-override;
+}

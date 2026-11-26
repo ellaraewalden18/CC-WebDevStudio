@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Pet Caretaker!</title>
+
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body class="body-style">
+
+        <h1>
+            Pet Caretaker!
+        </h1>
+
+            <div id="pet-container">
+                <div id="pet" style="position: relative; left: 0px;">
+                    <p>&nbsp&nbsp&nbsp&nbsp<span id="accessory"></span>&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp</p>
+                    <p style="line-height: 0.5;">&nbsp &nbsp^&nbsp &nbsp ^ &nbsp &nbsp &nbsp &nbsp &nbsp</p>
+                    <p><span id="face">=(● ⌄ ●)=</span>&nbsp &nbsp &nbsp &nbsp</p>
+                    <p>&nbsp&nbsp | __ _ |==>&nbsp</p>
+                    <p style="line-height: 0;">&nbsp &nbsp ⌄ &nbsp ⌄&nbsp⌄&nbsp &nbsp &nbsp &nbsp &nbsp</p>
+                </div>
+            </div>
+
+         <div id="content-container">
+
+            <div id="pet-info">
+                <h2>Pet Info: </h2>
+
+                <p> Your pet's name is: <span id="name">N/A</span></p>
+                <p> Your pet is: <span id="age">0 second(s)</span> old!</p>
+                <p> Their current life-stage is therefore: <span id="stage"></span></p>
+            </div>
+
+            <div id="settings">
+                <h2>Customise Your Pet!</h2>
+
+                <label for="PetName"> Name:</label>
+                <input type="text" id="PetName" name="PetName" placeholder="Test">
+
+                <label for="PetColour"> Pet Colour:</label>
+                <input type="color" id="PetColour" name="PetColour" value="#000000" size="20">
+
+                <p> Accessory: </p>
+                <button id="None" type="button" value="">None</button>
+                <button id="Hat" type="button" value="&#127913">Hat</button>
+                <button id="Flower" type="button" value="&#127799">Flower</button>
+                <button id="Crown" type="button" value="&#128081">Crown</button>
+                
+            </div>
+        </div>
+
+        <script src="script.js"> </script>
+    </body>
+
+</html>
