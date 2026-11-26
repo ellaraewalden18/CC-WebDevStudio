@@ -4,8 +4,11 @@ body {
     font: 16px 'Trebuchet MS', sans-serif;
 }
 
-h1 {
+h1, #warning {
     text-align: center;
+    margin: auto;
+    padding: 15px;
+    width: 500px;
 }
 
 #content-container {
