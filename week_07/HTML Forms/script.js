@@ -82,7 +82,7 @@ function checkStage(minutes, hours) {
 }
 
 function blink() { 
-    document.getElementById("face").textContent = "=(─ ⌄ ─)=";
+    document.getElementById("face").textContent = "=(- ⌄ -)=";
     setTimeout(function() {
         document.getElementById("face").textContent = "=(● ⌄ ●)=";
     }, 500);

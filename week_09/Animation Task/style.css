@@ -1,0 +1,32 @@
+body {
+    background-color: aliceblue;
+    color: rgb(7, 36, 64);
+    font: bold 16px/1.5 "Verdana", Arial, sans-serif;
+}
+
+button {
+    background-color: rgb(183, 220, 255);
+    border: 5px inset rgb(56, 113, 167);
+    width: 100px;
+    height: auto;
+    padding: 5px;
+}
+
+#container {
+    margin: auto;
+    width: 80%;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+#div1 {
+    width: 250px;
+    height: 15px;
+    background-color: rgb(0, 123, 255);
+}
+
+#div2 {
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+}

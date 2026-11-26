@@ -1,0 +1,10 @@
+.animal {
+    margin: auto;
+    position: relative;
+}
+
+.animal img {
+    width: 100px;
+    height: auto;
+    position: absolute;
+}
