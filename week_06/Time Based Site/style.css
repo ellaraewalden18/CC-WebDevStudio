@@ -1,0 +1,24 @@
+.container {
+    display: grid;
+    grid-template-areas:
+        "title title"
+        "image text";
+    grid-template-columns: 1fr 1fr;
+    background-color: #d8ecff;
+}
+
+.container div.title {
+    grid-area: title;
+}
+
+.container image {
+    grid-area: image;
+}
+
+.container div.text {
+    grid-area: text;
+}
+
+.text {
+    font-size: 19px;
+}

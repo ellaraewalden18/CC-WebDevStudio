@@ -1,0 +1,2 @@
+const morningText = ["good morning.", "this is a site that changes energy over time.", "i am very tired, this means i have:", "low energy text", "a light sleepy colour scheme", "a simple blocky layout", "a slow typing speed"]
+const afternoonText = ["GOOD AFTERNOON!", "This is a website that changes energy over time!!!", "I am FULL of energy, this means I have:", "VERY high energy text!", "A bright and active colour scheme!" ]
