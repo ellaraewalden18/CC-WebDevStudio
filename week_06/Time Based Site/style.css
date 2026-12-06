@@ -5,6 +5,7 @@
         "image text";
     grid-template-columns: 1fr 1fr;
     background-color: #d8ecff;
+    padding: 30px;
 }
 
 .container div.title {
@@ -19,6 +20,122 @@
     grid-area: text;
 }
 
-.text {
-    font-size: 19px;
+.morning {
+    background-color: #F7F5E1;
+    color: #77577F;
+    font: x-large Verdana, sans-serif;
+    letter-spacing: 1.2px;
+}
+
+.morning h1 {
+    color: #59415F;
+    font-size: 32px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 3.2px;
+}
+
+.morning h3 {
+    color: #59415F;
+    font-weight: bold;
+}
+
+.morning li {
+    font-size: large;
+    line-height: 1.5;
+    letter-spacing: 0.6px;
+}
+
+.morning img {
+    background-color: #77577F;
+    padding: 20px;
+}
+
+.afternoon {
+    background-color: #274DEA;
+    color: #F5F4AD;
+    font: bold x-large Tahoma, sans-serif;
+    letter-spacing: -0.5px;
+}
+
+.afternoon h1 {
+    color: #EBED83;
+    letter-spacing: -1.5px;
+}
+
+.afternoon h3 {
+    color: #EBED83;
+}
+
+.afternoon li {
+    font-size: large;
+    font-weight: normal;
+    letter-spacing: 0px;
+}
+
+.afternoon img {
+    background-color: #A4E4FF;
+    border-radius: 25%;
+    corner-shape: bevel;
+    padding: 30px;
+}
+
+.evening {
+    background-color: #B5A9FC;
+    color: #322671;
+    font: x-large Arial, sans-serif;
+}
+
+.evening h1 {
+    color: #0E023A;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.evening h3 {
+    color: #0E023A;
+    font-weight: normal;
+}
+
+.evening li {
+    font-size: large;
+    line-height: 1.5;
+}
+
+.evening img {
+    background-color: #5347B5;
+    border-radius: 25%;
+    padding: 20px;
+}
+
+.night {
+    background-color: #2C2C2C;
+    color: #FFFFFF;
+    font: x-large "Times New Roman", serif;
+    letter-spacing: 1.5px;
+}
+
+.night h1 {
+    color: #D6D6D6;
+    font-size: 28px;
+    font-weight: bold;
+    font-style: oblique;
+    letter-spacing: 4px;
+}
+
+.night h3 {
+    color: #D6D6D6;
+    font-weight: bold;
+}
+
+.night li {
+    font-size: large;
+    line-height: 2;
+    letter-spacing: 1px;
+}
+
+.night img {
+    background-color: #D9D9D9;
+    border-radius: 100%;
+    padding: 50px;
 }

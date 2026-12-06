@@ -7,13 +7,24 @@ const renderer = new THREE.WebGLRenderer(); //Creates renderer, the main object 
 renderer.setSize(window.innerWidth, window.innerHeight);
 document.body.appendChild(renderer.domElement);
 
-const color = 0xFFFFFF;
-const intensity = 3;
-const light = new THREE.AmbientLight(color, intensity);
-scene.add(light);
+// //Ambient Lighting
+const ambLight = new THREE.AmbientLight(0xFFFFFF, 1);
+scene.add(ambLight);
 
+//Hemisphere Lighting
+const hemLight = new THREE.HemisphereLight(0xFF00A2, 0x0020C2, 3);
+
+scene.add(hemLight);
+
+const floorGeometry = new THREE.CylinderGeometry(3, 4, 0.5, 32);
 const sphereBody = new THREE.SphereGeometry();
 const coneBody = new THREE.ConeGeometry(1.25, 2, 32);
+
+const floorMaterial = new THREE.MeshPhongMaterial({
+    color: 0x999999,
+    side: THREE.DoubleSide,
+    flatShading: true,
+});
 const bodyWhite = new THREE.MeshPhongMaterial({
     color: 0xFFFFFF,
     flatShading: true,
@@ -30,6 +41,10 @@ const bodyBlack = new THREE.MeshPhongMaterial({
     color: 0x000000,
     flatShading: true,
 });
+
+const floor = new THREE.Mesh(floorGeometry, floorMaterial);
+floor.position.y = -2.5;
+scene.add(floor);
 
 const cat = new THREE.Group();
 
@@ -102,7 +117,7 @@ const controls = new OrbitControls(camera, renderer.domElement);
             
 function animate() {
     requestAnimationFrame(animate);
-    cat.rotation.y += 0.01;
+    cat.rotation.y += 0.005;
     controls.update();
     renderer.render(scene, camera);
 }
