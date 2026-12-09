@@ -8,37 +8,42 @@
     </head>
 
     <body>
+        
+        <div class="timeContainer">
+                <p id="real-time">xx:xx</p>
+                <p id="real-date">xx/xx/xx</p>
+        </div>
 
-        <div class="container">
+        <div class="mainContainer">
 
             <div class="title">
-                <h1>Current Time Title</h1>
-                <h3>This is a site that changes energy over time.</h3>
+                <h1 id="txt-title">Loading information...</h1>
+                <h3 id="txt-subtitle"></h3>
                 <hr>
             </div>
 
             <div class="image">
-                <img id="emojiImage" src="Images/test.png" width="200">
+                <img id="emoji-image" width="200">
             </div>
 
             <div class="text">
-                <p>Description of how the website is feeling.</p>
-                <ul>
-                    <li>Text Energy</li>
-                    <li>Colour Scheme</li>
-                    <li>Layout Energy</li>
-                    <li>Typing Speed</li>
+                <p id="txt-listtitle"></p>
+                <ul id="txt-list">
                 </ul>
 
-                <p>Further Text</p>
+                <p id="txt-further"></p>
             </div>
         </div>
 
-        <p> Test Buttons:</p>
-        <button type="button" value="morning" id="btn-morning">Morning</button>
-        <button type="button" value="afternoon" id="btn-afternoon">Afternoon</button>
-        <button type="button" value="evening" id="btn-evening">Evening</button>
-        <button type="button" value="night" id="btn-night">Night</button>
+        <h3>This is a site that changes in energy as the day goes on!</h3>
+        <p>You can wait for the design to change across the day, or press a button below to see the four designs for each time of day!</p>
+        <p>(The site's design will still automatically change between energy states at 6am, 12pm, 6pm, and 12am)</p>
+        <div class="buttons">
+            <button class="morning" type="button" value="morning" id="btn-morning">Morning</button>
+            <button class="afternoon" type="button" value="afternoon" id="btn-afternoon">Afternoon</button>
+            <button class="evening" type="button" value="evening" id="btn-evening">Evening</button>
+            <button class="night" type="button" value="night" id="btn-night">Night</button>
+        </div>
 
         <script src="script.js"> </script> 
 
