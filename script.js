@@ -1,0 +1,1 @@
+document.getElementById("test").textContent = "I am different now!";
