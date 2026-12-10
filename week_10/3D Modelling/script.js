@@ -13,7 +13,6 @@ scene.add(ambLight);
 
 //Hemisphere Lighting
 const hemLight = new THREE.HemisphereLight(0xFF00A2, 0x0020C2, 3);
-
 scene.add(hemLight);
 
 const floorGeometry = new THREE.CylinderGeometry(3, 4, 0.5, 32);
